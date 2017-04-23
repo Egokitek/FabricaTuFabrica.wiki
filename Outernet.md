@@ -1,6 +1,6 @@
-Quizás no hayas oido hablar nunca de Outernet. Yo tampoco hasta que dí con ellos de forma casual hace unos dos años. Uno se pregunta por que hay cosas tan potentes ahí fuera que pasan desapercibidas para los medios. Mas del 60% de la población mundial no dispone de acceso a Internet. Outernet intenta reducir esa brecha de una manera muy económica. Primero te adjunto un diagrama en el que verás como funciona:
+Quizás no hayas oido hablar nunca de Outernet. Yo tampoco hasta que dí con ellos de forma casual hace unos dos años. Uno se pregunta por que hay cosas tan potentes ahí fuera que pasan desapercibidas para los medios. **Mas del 60% de la población mundial no dispone de acceso a Internet**. Outernet intenta reducir esa brecha de una manera muy económica. Primero te adjunto un diagrama en el que verás como funciona:
 
-
+![Como funciona Outernet](https://i1.wp.com/www.egokitek.com/wp-content/uploads/2017/04/Howouternetworks4.png)
 
 Como funciona outernet
 Como funciona outernet
